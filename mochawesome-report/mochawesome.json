@@ -1,0 +1,100 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-03-10T01:14:11.816Z",
+    "end": "2026-03-10T01:14:12.201Z",
+    "duration": 385,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "d21e13df-69f1-4162-b087-1b9e850f2864",
+      "title": "",
+      "fullFile": "cypress/e2e/meli.cy.js",
+      "file": "cypress/e2e/meli.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "fed01c1d-d077-4a34-8775-5210711be5bb",
+          "title": "API Test - Mercado Libre",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Verify departments list from Mercado Libre",
+              "fullTitle": "API Test - Mercado Libre Verify departments list from Mercado Libre",
+              "timedOut": null,
+              "duration": 370,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.request({\n  method: \"GET\",\n  url: \"https://www.mercadolibre.com.ar/menu/departments\"\n}).then((response) => {\n  expect(response.status).to.eq(200);\n  expect(response.body).to.have.property(\"departments\");\n  expect(response.body.departments).to.be.an(\"array\");\n});",
+              "err": {},
+              "uuid": "a703bde3-8226-429f-9d9d-0bc996ddc7d5",
+              "parentUUID": "fed01c1d-d077-4a34-8775-5210711be5bb",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "a703bde3-8226-429f-9d9d-0bc996ddc7d5"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 370,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": null,
+      "version": "6.3.2"
+    }
+  }
+}
